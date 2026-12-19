@@ -1,0 +1,5 @@
+# dsh-touguji bundle patch: mounts the 投股基 investment ledger plugin.
+- insert:
+    - id: dsh-touguji
+      name: 'dsh-touguji'
+      config: {}
